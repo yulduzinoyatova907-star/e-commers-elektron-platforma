@@ -1,0 +1,152 @@
+You are a senior frontend architect and elite React engineer.
+
+Build a world-class cloud-based e-commerce frontend platform for a mobile accessories marketplace.
+
+Tech Stack:
+- React.js
+- Next.js App Router
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- Redux Toolkit or Zustand
+- React Query / TanStack Query
+- Axios
+- Shadcn UI
+- Responsive Design
+- Dark/Light Mode
+- i18n multi-language support
+- Clean Architecture
+- Feature-based folder structure
+
+Project Goal:
+Create a premium electronic commerce platform focused on selling:
+- Phone cases
+- Chargers
+- Power banks
+- Earbuds
+- Smart watches
+- Cables
+- Gaming accessories
+- Mobile gadgets
+
+Architecture Requirements:
+Use enterprise-level scalable architecture similar to large production systems.
+
+Folder Structure:
+src/
+ ├── app/
+ ├── pages/
+ ├── components/
+ │    ├── ui/
+ │    ├── shared/
+ │    ├── product/
+ │    ├── cart/
+ │    ├── checkout/
+ │    └── animations/
+ ├── features/
+ ├── services/
+ ├── hooks/
+ ├── store/
+ ├── layouts/
+ ├── lib/
+ ├── utils/
+ ├── types/
+ ├── constants/
+ ├── providers/
+ ├── styles/
+ └── assets/
+
+UI/UX Requirements:
+- Apple-level premium design
+- Cinematic hero sections
+- Smooth animations
+- Glassmorphism effects
+- Gradient lighting
+- Interactive hover effects
+- Fully responsive mobile-first design
+- Professional product cards
+- Animated cart interactions
+- Elegant checkout flow
+- Modern typography
+- Skeleton loading states
+- Empty states
+- Error states
+- Toast notifications
+
+Pages:
+- Home
+- Products
+- Product Details
+- Categories
+- Flash Sale
+- Cart
+- Wishlist
+- Checkout
+- User Profile
+- Orders
+- Authentication
+- Admin Dashboard UI
+- Search Results
+- 404 Page
+
+Features:
+- Advanced filtering
+- Product search
+- Add to cart
+- Wishlist system
+- Authentication UI
+- OTP verification UI
+- Payment UI integration
+- Order tracking UI
+- Product reviews
+- Ratings
+- Coupons
+- Responsive navbar
+- Sticky header
+- Mega menu
+- Product gallery slider
+- Related products
+- Recently viewed products
+
+Cloud & Performance:
+- Optimized image loading
+- Lazy loading
+- Code splitting
+- SEO optimization
+- SSR & CSR hybrid rendering
+- Reusable component architecture
+- Clean API integration structure
+- Environment configuration
+- Secure frontend practices
+
+Design Inspiration:
+Mix of:
+- Apple
+- Amazon
+- Shopify
+- Samsung
+- Nothing.tech
+- Stripe
+- Vercel
+
+Coding Rules:
+- Write production-ready code
+- Use reusable components
+- Use TypeScript everywhere
+- Avoid messy code
+- Use clean naming conventions
+- Use scalable state management
+- Follow SOLID principles
+- Follow modern React best practices
+
+Output Requirements:
+- Generate complete frontend code
+- Create reusable components
+- Add realistic mock data
+- Include beautiful animations
+- Add loading states
+- Add responsive layouts
+- Create professional UI
+- Use clean comments where needed
+
+The final result must feel like a billion-dollar startup product.
